@@ -38,4 +38,14 @@ src/com/library/Main.java
 - View all books  
 
 ## 📸 Screenshots (Optional)
-_Add screenshots of your console output here_
+
+PS C:\Users\priya\Downloads\Vityarthi_Java_Project\Vityarthi Java Project>  & 'C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin\java.exe' '-XX:+ShowCodeDetailsInExceptionMessages' '-cp' 'C:\Users\priya\AppData\Roaming\Code\User\workspaceStorage\5f016eb6847d9194344db82e70b1a78d\redhat.java\jdt_ws\Vityarthi Java Project_83d4bd6c\bin' 'com.library.Main' 
+
+1. Add Book
+2. Issue Book
+3. Return Book
+4. Show Books
+5. Exit
+Enter choice: 3
+Enter Book ID to return: 5347
+Book is not issued.
